@@ -1,0 +1,217 @@
+/* 꿈친구 (kkumchingu) — 정책 문서 공통 스타일 */
+/* 라벤더 #A78BFA 브랜드 톤, 모바일 우선, 가독성 우선 */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo",
+    "Malgun Gothic", "맑은 고딕", sans-serif;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #2d2a3a;
+  background: #faf9fc;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 24px 64px;
+}
+
+/* 상단 — 마스코트 자리 + 타이틀 */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #6b6582;
+}
+
+.brand .dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #a78bfa 0%, #fbbf8a 100%);
+}
+
+h1 {
+  margin: 4px 0 6px;
+  font-size: 26px;
+  line-height: 1.35;
+  font-weight: 700;
+  color: #1f1b2e;
+  letter-spacing: -0.01em;
+}
+
+.subtitle {
+  margin: 0 0 28px;
+  font-size: 14px;
+  color: #8a8499;
+}
+
+/* 본문 섹션 */
+section {
+  margin-top: 28px;
+}
+
+h2 {
+  margin: 28px 0 10px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #1f1b2e;
+  letter-spacing: -0.005em;
+  padding-left: 10px;
+  border-left: 3px solid #a78bfa;
+}
+
+h3 {
+  margin: 18px 0 6px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #4a4360;
+}
+
+p {
+  margin: 8px 0 12px;
+  color: #3a354d;
+}
+
+ul,
+ol {
+  margin: 8px 0 14px;
+  padding-left: 22px;
+  color: #3a354d;
+}
+
+li {
+  margin: 4px 0;
+}
+
+li::marker {
+  color: #a78bfa;
+}
+
+strong {
+  color: #1f1b2e;
+  font-weight: 600;
+}
+
+a {
+  color: #7c5cff;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+a:hover {
+  color: #6644e6;
+}
+
+/* 표 — 개인정보 처리 위탁 등 */
+table {
+  width: 100%;
+  margin: 12px 0 18px;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid #ece8f4;
+  vertical-align: top;
+}
+
+th {
+  background: #f3eefd;
+  color: #4a4360;
+  font-weight: 600;
+}
+
+/* 안내 박스 */
+.note {
+  margin: 18px 0;
+  padding: 14px 16px;
+  background: #f3eefd;
+  border-radius: 12px;
+  font-size: 14px;
+  color: #4a4360;
+}
+
+.note strong {
+  color: #6644e6;
+}
+
+/* 푸터 */
+footer {
+  margin-top: 56px;
+  padding-top: 20px;
+  border-top: 1px solid #ece8f4;
+  font-size: 13px;
+  color: #8a8499;
+}
+
+footer a {
+  color: #6b6582;
+}
+
+/* 목차 (index.html) */
+.toc {
+  display: grid;
+  gap: 12px;
+  margin: 24px 0 8px;
+}
+
+.toc-card {
+  display: block;
+  padding: 18px 20px;
+  background: white;
+  border: 1px solid #ece8f4;
+  border-radius: 14px;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.15s ease, transform 0.1s ease;
+}
+
+.toc-card:hover {
+  border-color: #a78bfa;
+  transform: translateY(-1px);
+}
+
+.toc-card .title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f1b2e;
+  margin-bottom: 4px;
+}
+
+.toc-card .desc {
+  font-size: 13px;
+  color: #6b6582;
+}
+
+/* 반응형 */
+@media (min-width: 768px) {
+  body {
+    font-size: 16px;
+  }
+  h1 {
+    font-size: 30px;
+  }
+  h2 {
+    font-size: 19px;
+  }
+}
